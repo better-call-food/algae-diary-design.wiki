@@ -1,1 +1,5 @@
-Welcome to the algae-design wiki!
+# 养藻日记系统设计目标
+
+* 保证螺旋藻活着
+* 解放个人生产力
+* 数据统计和分享
