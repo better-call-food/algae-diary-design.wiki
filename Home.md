@@ -1,1 +1,3 @@
-Welcome to the algae-diary-design wiki!
+# [首页](../wiki/%E9%A6%96%E9%A1%B5)
+
+# [设备端](../wiki/设备端)
